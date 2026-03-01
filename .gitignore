@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+
+# Data / index (keep dirs, ignore contents)
+data/raw/*
+data/processed/*
+vector_store/faiss_index/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!vector_store/faiss_index/.gitkeep
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
